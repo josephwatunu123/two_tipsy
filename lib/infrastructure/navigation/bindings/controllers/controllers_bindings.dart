@@ -1,0 +1,1 @@
+export 'package:two_tipsy/infrastructure/navigation/bindings/controllers/home.controller.binding.dart'; 
